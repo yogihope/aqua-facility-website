@@ -65,7 +65,7 @@ As a growing PAN India facility management company, our philosophy remains:
     readMinutes: 3,
     publishedAt: "2026-12-04",
     seoTitle:
-      "Waste Management & Facility Management Services in Gujarat | Aqua",
+      "Waste Management & Facility Management Services in Gujarat",
     seoDescription:
       "Aqua Facility Services provides commercial and industrial waste management, housekeeping and integrated facility management solutions across Gujarat and India.",
     serviceSlug: "integrated-facility-management",
