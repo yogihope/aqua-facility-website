@@ -147,6 +147,48 @@ export const jobs: JobContent[] = [
     ],
     applyEmail: "admin@aquafacility.com",
   },
+  {
+    slug: "project-coordinator-om-industrial-utilities",
+    title: "Project Coordinator – O&M of Industrial Utilities",
+    category: "Technical & Supervisory",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: "Ahmedabad, Gujarat",
+    employmentType: "Full-time",
+    experience: "5–8 years",
+    skill: "Industrial Utilities O&M",
+    description:
+      "Plan, mobilise and run operation and maintenance of industrial utilities at client sites — compressors, cooling towers, chillers and HVAC, pumps, DG sets, boilers, ETP/STP and RO/DM plants, and fire systems — coordinating HR, procurement, site supervisors and clients.",
+    requirements: [
+      "Diploma or B.E. in Mechanical, Electrical or Instrumentation Engineering",
+      "5–8 years in industrial operation and maintenance projects",
+      "Manpower planning, site mobilisation and shift rostering",
+      "Troubleshooting and preventive maintenance of utility systems",
+      "Managing site supervisors, technicians and client coordination",
+      "Daily and monthly MIS, project and cost reporting",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "hr-project-administration-officer-om-industrial-utilities",
+    title: "HR & Project Administration Officer – O&M of Industrial Utilities",
+    category: "Corporate",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: "Ahmedabad, Gujarat",
+    employmentType: "Full-time",
+    experience: "4–6 years",
+    skill: "Recruitment & Project Administration",
+    description:
+      "Own recruitment, manpower mobilisation, payroll, site HR administration, procurement coordination and client-invoicing documentation for industrial utilities O&M projects, working with the Project Coordinator, site supervisors and Finance.",
+    requirements: [
+      "Bachelor's degree in HR, Business Administration, Commerce or related field",
+      "4–6 years in recruitment, HR operations and project administration",
+      "Technical recruitment for industrial O&M and multi-location projects",
+      "Payroll, attendance, joining formalities and statutory deductions (PF, ESIC, PT, TDS)",
+      "Compiling invoice supporting documents and coordinating with Finance and Procurement",
+      "Recruitment, payroll and site administration MIS reporting",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
 ];
 
 export const getJob = (slug: string) => jobs.find((j) => j.slug === slug);
