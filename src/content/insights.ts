@@ -13,7 +13,7 @@ export const INSIGHT_CATEGORIES = [
 
 export const insights: InsightContent[] = [
   {
-    slug: "why-professional-warehouse-management-is-critical-for-modern-industrial-operations",
+    slug: "professional-warehouse-management",
     title:
       "Why Professional Warehouse Management Is Critical for Modern Industrial Operations",
     category: "Facility Management",

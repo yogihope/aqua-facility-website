@@ -68,6 +68,13 @@ export const redirects: RedirectContent[] = [
     destination: "/projects/",
     statusCode: 301,
   },
+  {
+    source:
+      "/insights/why-professional-warehouse-management-is-critical-for-modern-industrial-operations/",
+    destination: "/insights/professional-warehouse-management/",
+    statusCode: 301,
+    note: "Article slug shortened a day after publishing.",
+  },
 ];
 
 /**
