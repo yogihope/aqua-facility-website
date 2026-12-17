@@ -75,6 +75,7 @@ From warehouse management services in Gujarat and material handling services to 
     seoDescription:
       "Aqua Facility Services provides warehouse management, material handling, warehouse manpower, store and inventory management services for industrial operations across Gujarat.",
     serviceSlug: "integrated-facility-management",
+    heroImage: "/insights/professional-warehouse-management-industrial-operations.jpg",
   },
   {
     slug: "why-professional-waste-management-is-essential-for-modern-facilities",
