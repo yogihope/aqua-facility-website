@@ -108,6 +108,28 @@ export const jobs: JobContent[] = [
       "Able to handle uniform, shoes, PPE and machine purchase",
     ],
     applyEmail: "admin@aquafacility.com",
+    active: false,
+  },
+  {
+    slug: "tender-proposal-executive-ahmedabad",
+    title: "Tender & Proposal Executive",
+    category: "Corporate",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: "Ahmedabad, Gujarat",
+    employmentType: "Full-time",
+    experience: "2+ years",
+    skill: "Tendering & Business Development",
+    description:
+      "Manage the full tender and proposal process for Government, PSU and private sector clients — finding opportunities, analysing tender documents and eligibility, preparing technical and commercial bids, submitting online and offline, and following up until the contract is awarded.",
+    requirements: [
+      "Any graduate or postgraduate; Commerce, Business Administration, Management or Engineering preferred",
+      "Minimum 2 years in tendering, bid management or techno-commercial proposals",
+      "Hands-on with e-tendering portals such as GeM, nProcure, CPPP, IREPS and SAP Ariba",
+      "BOQ preparation, manpower costing, EMD and bank guarantee knowledge",
+      "Excellent English reading, good writing, and strong Excel, Word and PowerPoint",
+      "Facility management, industrial services, security, catering or tender consultancy background preferred",
+    ],
+    applyEmail: "admin@aquafacility.com",
   },
   {
     slug: "pa-to-md-in-office-ahmedabad",

@@ -242,7 +242,7 @@ async function main() {
       requirements: job.requirements,
       applyEmail: job.applyEmail ?? null,
       featured: job.featured ?? false,
-      published: true,
+      published: job.active !== false,
     };
     await prisma.job.upsert({
       where: { slug: job.slug },

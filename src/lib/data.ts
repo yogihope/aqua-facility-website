@@ -266,7 +266,7 @@ export async function getTechCapabilities(): Promise<TechCapabilityContent[]> {
 /* -------------------------------------------------------------------------- */
 
 export async function getJobs(): Promise<JobContent[]> {
-  return withDb(async () => {
+  return withDb<JobContent[]>(async () => {
     const rows = await prisma.job.findMany({
       where: {
         published: true,
@@ -289,7 +289,7 @@ export async function getJobs(): Promise<JobContent[]> {
       applyEmail: r.applyEmail ?? undefined,
       featured: r.featured,
     }));
-  }, staticJobs);
+  }, staticJobs.filter((job) => job.active !== false));
 }
 
 /* -------------------------------------------------------------------------- */

@@ -116,6 +116,8 @@ export type JobContent = {
   applyEmail?: string;
   /** Surfaces the role above the board as the current headline vacancy. */
   featured?: boolean;
+  /** `false` keeps the role on file but hides it from the public site. */
+  active?: boolean;
 };
 
 export type InsightContent = {
