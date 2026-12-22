@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef } from "react";
 
-type Client = { name: string; logo: string; dark?: boolean };
+type Client = { name: string; logo: string };
 
 /** Pixels per second of automatic movement. */
 const SPEED = 40;
@@ -112,11 +112,7 @@ export function ClientRail({ clients }: { clients: Client[] }) {
               aria-hidden={i >= clients.length || undefined}
             >
               <div
-                className={`flex h-28 w-48 select-none items-center justify-center rounded-[1.25rem] border px-7 transition-colors duration-300 sm:h-32 sm:w-56 ${
-                  client.dark
-                    ? "border-charcoal/15 bg-charcoal hover:border-gold/50"
-                    : "border-line bg-white hover:border-gold/40"
-                }`}
+                className="flex h-28 w-48 select-none items-center justify-center rounded-[1.25rem] border px-7 transition-colors duration-300 sm:h-32 sm:w-56 border-line bg-white hover:border-gold/40"
               >
                 <div className="relative h-14 w-full">
                   <Image
