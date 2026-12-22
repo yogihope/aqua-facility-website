@@ -1,5 +1,8 @@
 import type { JobContent } from "./types";
 
+/** Location for roles deployed to client sites anywhere in the country. */
+export const ACROSS_INDIA = "Across India";
+
 /**
  * Section 6.34 — tabs by category, filters by location / company / skill.
  *
@@ -10,8 +13,7 @@ import type { JobContent } from "./types";
  */
 export const JOB_CATEGORIES = [
   "Corporate",
-  "Technical & Supervisory",
-  "Workforce",
+  "Technical",
 ] as const;
 
 export const jobs: JobContent[] = [
@@ -172,7 +174,7 @@ export const jobs: JobContent[] = [
   {
     slug: "project-coordinator-om-industrial-utilities",
     title: "Project Coordinator – O&M of Industrial Utilities",
-    category: "Technical & Supervisory",
+    category: "Corporate",
     company: "Aqua Facility Services Pvt. Ltd.",
     location: "Ahmedabad, Gujarat",
     employmentType: "Full-time",
@@ -208,6 +210,241 @@ export const jobs: JobContent[] = [
       "Payroll, attendance, joining formalities and statutory deductions (PF, ESIC, PT, TDS)",
       "Compiling invoice supporting documents and coordinating with Finance and Procurement",
       "Recruitment, payroll and site administration MIS reporting",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+
+  /* Structural steel fabrication trades, from the technical manpower job
+     descriptions supplied on 2026-12-22. */
+  {
+    slug: "fabricator-across-india",
+    title: "Fabricator",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Fabrication",
+    description:
+      "Carry out structural steel fabrication, fit-up and assembly to approved engineering drawings and specifications.",
+    requirements: [
+      "ITI Fitter / Fabrication or equivalent trade experience",
+      "Reads fabrication and assembly drawings",
+      "Measuring, marking, gas cutting, drilling, grinding and edge preparation",
+      "Fit-up with clamps, jigs and fixtures, holding alignment and tolerances",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "assistant-fabricator-across-india",
+    title: "Asst. Fabricator",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Fabrication",
+    description:
+      "Support the fabrication team with marking, cutting, grinding, fit-up and material handling under work instructions.",
+    requirements: [
+      "ITI, 10th pass or relevant trade experience (semi-skilled)",
+      "Basic measurement, grinding and material identification",
+      "Safe use of hand tools and portable power tools",
+      "Joint preparation, spatter cleaning and material shifting",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "mig-welder-across-india",
+    title: "MIG Welder",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Welding",
+    description:
+      "Perform MIG/MAG (GMAW) welding of structural steel components to the approved Welding Procedure Specification (WPS).",
+    requirements: [
+      "ITI Welder or trade certification",
+      "Reads welding symbols, joint details and WPS",
+      "Fillet, butt and groove welding in qualified positions",
+      "Sets current, voltage, wire feed and shielding gas",
+      "Recognises visible weld defects such as cracks, porosity and undercut",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "cnc-operator-across-india",
+    title: "CNC Operator",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "CNC Processing",
+    description:
+      "Operate CNC cutting, drilling and structural steel processing machines to drawing requirements.",
+    requirements: [
+      "ITI, Diploma or CNC training",
+      "CNC plasma, oxy-fuel, drilling or beam processing machines",
+      "Reads cutting drawings and loads approved programs and nesting files",
+      "Sets machine origin, parameters and offsets; checks first piece and finished dimensions",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "saw-welder-across-india",
+    title: "SAW Welder",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Welding",
+    description:
+      "Carry out submerged arc welding (SAW) of built-up beams, columns, girders and heavy structural steel assemblies.",
+    requirements: [
+      "ITI Welder or SAW training",
+      "Automatic or semi-automatic SAW equipment, carriage or gantry",
+      "Longitudinal welding of built-up H-beams and I-beams",
+      "Flux handling, WPS parameters, preheat and interpass temperature control",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "tack-operator-across-india",
+    title: "Tack Operator",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Beam Assembly",
+    description:
+      "Position, align and tack weld structural components before final welding.",
+    requirements: [
+      "ITI Welder or relevant trade experience",
+      "Beam assembly and tack welding equipment",
+      "Aligns web plates, flange plates and sections to fabrication drawings",
+      "Maintains root gap, squareness and dimensional accuracy",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "machine-operator-across-india",
+    title: "Machine Operator",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Machine Shop",
+    description:
+      "Operate conventional and semi-automatic structural fabrication machines.",
+    requirements: [
+      "ITI or machine operation training",
+      "Shearing, bandsaw, radial drilling, hydraulic press, rolling, punching or edge milling machines",
+      "Sets tools, dies, fixtures and machine parameters",
+      "Dimensional checks, daily pre-use checks and machine safety",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "industrial-painter-across-india",
+    title: "Painter",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Surface Coating",
+    description:
+      "Apply specified protective coating systems to fabricated structural steel components.",
+    requirements: [
+      "Industrial painting trade experience",
+      "Airless spray, conventional spray, brush and roller application",
+      "Mixes primer, intermediate and finish coats in specified proportions",
+      "Wet and dry film thickness (WFT/DFT) measurement",
+      "Safe handling of paints and solvents",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "blaster-across-india",
+    title: "Blaster",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Surface Preparation",
+    description:
+      "Prepare structural steel surfaces by abrasive or shot blasting to the specified cleanliness and profile.",
+    requirements: [
+      "Industrial blasting trade experience",
+      "Abrasive blasting or automatic shot blasting equipment",
+      "Surface preparation grades such as Sa 2, Sa 2½ and Sa 3",
+      "Correct use of respiratory and blasting protection",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "electrician-across-india",
+    title: "Electrician",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Electrical Maintenance",
+    description:
+      "Carry out preventive and breakdown electrical maintenance of fabrication plant equipment.",
+    requirements: [
+      "ITI Electrician or applicable authorization",
+      "Motors, starters, contactors, relays, control panels and VFDs",
+      "Fault finding on CNC machines, welding machines, cranes and compressors",
+      "Reads electrical drawings and uses test instruments; knowledge of PLC and SCADA",
+      "Follows electrical isolation, LOTO and permit procedures",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "maintenance-fitter-across-india",
+    title: "Maintenance Fitter",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Mechanical Maintenance",
+    description:
+      "Carry out preventive maintenance and breakdown repairs on fabrication machinery and associated equipment.",
+    requirements: [
+      "ITI Fitter or Mechanical trade",
+      "Bearings, shafts, gears, couplings, chains and drive systems",
+      "Alignment, levelling, lubrication and part replacement",
+      "Hydraulic and pneumatic fault attendance",
+      "Follows isolation and LOTO procedures",
+    ],
+    applyEmail: "admin@aquafacility.com",
+  },
+  {
+    slug: "crane-operator-across-india",
+    title: "Crane Operator",
+    category: "Technical",
+    company: "Aqua Facility Services Pvt. Ltd.",
+    location: ACROSS_INDIA,
+    employmentType: "Full-time",
+    experience: "2–3 years",
+    skill: "Material Handling",
+    description:
+      "Operate EOT and overhead cranes for safe movement of structural steel and fabricated components.",
+    requirements: [
+      "Crane operation training and competency certification",
+      "EOT crane operation by pendant, remote or cabin controls",
+      "Pre-use checks of hooks, ropes, brakes, limit switches and emergency stop",
+      "Works to rigger signals and within safe working load",
     ],
     applyEmail: "admin@aquafacility.com",
   },

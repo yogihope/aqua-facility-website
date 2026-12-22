@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
 import { publishedAwards } from "@/content/awards";
+import { ACROSS_INDIA } from "@/content/careers";
 
 /** Section 11.1 — canonical URLs, OG/Twitter metadata, unique titles. */
 export const SITE_URL =
@@ -214,7 +215,10 @@ export function jobPostingSchema(input: {
       "@type": "Place",
       address: {
         "@type": "PostalAddress",
-        addressLocality: input.location,
+        // A nationwide role has no locality to state, only the country.
+        ...(input.location === ACROSS_INDIA
+          ? {}
+          : { addressLocality: input.location }),
         addressCountry: "IN",
       },
     },

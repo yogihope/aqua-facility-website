@@ -102,7 +102,7 @@ export type TechCapabilityContent = {
 export type JobContent = {
   slug: string;
   title: string;
-  category: "Corporate" | "Technical & Supervisory" | "Workforce";
+  category: "Corporate" | "Technical";
   company: string;
   location: string;
   employmentType: string;

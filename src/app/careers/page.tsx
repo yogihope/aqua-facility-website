@@ -68,7 +68,7 @@ export default async function CareersPage() {
         }
         meta={[
           { label: "Open roles", value: String(jobs.length) },
-          { label: "Hiring for", value: "Head office, Ahmedabad" },
+          { label: "Hiring for", value: "Head office & sites across India" },
           { label: "Group companies", value: "Five" },
           { label: "Recognition", value: "Best Employer Brand 2026" },
         ]}
@@ -90,7 +90,7 @@ export default async function CareersPage() {
                 <span className="italic text-brown">hiring for now.</span>
               </>
             }
-            body={`Filter by category, location, group company or skill. Applications reach HR at ${site.careersEmail}; roles recruited directly list their own inbox.`}
+            body={`Choose Corporate or Technical, then filter by location, group company or skill. Applications reach HR at ${site.careersEmail}; roles recruited directly list their own inbox.`}
           />
 
           <div className="mt-12">

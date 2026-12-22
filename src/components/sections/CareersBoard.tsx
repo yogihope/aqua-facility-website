@@ -3,10 +3,11 @@
 import { useMemo, useState } from "react";
 import { Chip } from "@/components/ui/Bits";
 import { CtaLink } from "@/components/ui/Button";
+import { JOB_CATEGORIES } from "@/content/careers";
 import type { JobContent } from "@/content/types";
 import { cn } from "@/lib/utils";
 
-const TABS = ["All", "Corporate", "Technical & Supervisory", "Workforce"] as const;
+const TABS = JOB_CATEGORIES;
 type Tab = (typeof TABS)[number];
 
 /**
@@ -16,37 +17,46 @@ type Tab = (typeof TABS)[number];
  * to a shareable anchor so a specific role can still be sent to someone.
  */
 export function CareersBoard({ jobs }: { jobs: JobContent[] }) {
-  const [tab, setTab] = useState<Tab>("All");
+  const [tab, setTab] = useState<Tab>("Corporate");
   const [location, setLocation] = useState("All");
   const [company, setCompany] = useState("All");
   const [skill, setSkill] = useState("All");
 
-  const locations = useMemo(
-    () => ["All", ...new Set(jobs.map((j) => j.location))],
-    [jobs]
-  );
-  const companies = useMemo(
-    () => ["All", ...new Set(jobs.map((j) => j.company))],
-    [jobs]
-  );
-  const skills = useMemo(
-    () => ["All", ...new Set(jobs.map((j) => j.skill))],
-    [jobs]
+  // Filters only offer what exists in the open tab.
+  const tabJobs = useMemo(
+    () => jobs.filter((j) => j.category === tab),
+    [jobs, tab]
   );
 
-  const filtered = jobs.filter(
+  const selectTab = (next: Tab) => {
+    setTab(next);
+    setLocation("All");
+    setCompany("All");
+    setSkill("All");
+  };
+
+  const locations = useMemo(
+    () => ["All", ...new Set(tabJobs.map((j) => j.location))],
+    [tabJobs]
+  );
+  const companies = useMemo(
+    () => ["All", ...new Set(tabJobs.map((j) => j.company))],
+    [tabJobs]
+  );
+  const skills = useMemo(
+    () => ["All", ...new Set(tabJobs.map((j) => j.skill))],
+    [tabJobs]
+  );
+
+  const filtered = tabJobs.filter(
     (job) =>
-      (tab === "All" || job.category === tab) &&
       (location === "All" || job.location === location) &&
       (company === "All" || job.company === company) &&
       (skill === "All" || job.skill === skill)
   );
 
   const counts = Object.fromEntries(
-    TABS.map((t) => [
-      t,
-      t === "All" ? jobs.length : jobs.filter((j) => j.category === t).length,
-    ])
+    TABS.map((t) => [t, jobs.filter((j) => j.category === t).length])
   );
 
   return (
@@ -63,7 +73,7 @@ export function CareersBoard({ jobs }: { jobs: JobContent[] }) {
             role="tab"
             type="button"
             aria-selected={tab === item}
-            onClick={() => setTab(item)}
+            onClick={() => selectTab(item)}
             className={cn(
               "flex min-h-[44px] items-center gap-2 rounded-xl px-4 text-[0.875rem] font-semibold transition-colors duration-200",
               tab === item
