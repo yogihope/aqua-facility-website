@@ -309,6 +309,20 @@ body {
   margin-bottom: 1.35em;
 }
 
+.prose-aqua ul {
+  list-style: disc;
+  padding-left: 1.4em;
+  margin-bottom: 1.35em;
+}
+
+.prose-aqua li {
+  margin-bottom: 0.45em;
+}
+
+.prose-aqua li::marker {
+  color: var(--color-gold);
+}
+
 .prose-aqua h2 {
   font-family: var(--font-display);
   font-weight: 500;

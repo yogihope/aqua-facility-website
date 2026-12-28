@@ -400,6 +400,17 @@ function renderBody(body: string) {
       return <h3 key={i}>{trimmed.slice(4)}</h3>;
     }
 
+    const lines = trimmed.split("\n");
+    if (lines.every((line) => line.startsWith("- "))) {
+      return (
+        <ul key={i}>
+          {lines.map((line) => (
+            <li key={line}>{renderInline(line.slice(2))}</li>
+          ))}
+        </ul>
+      );
+    }
+
     return <p key={i}>{renderInline(trimmed)}</p>;
   });
 }
