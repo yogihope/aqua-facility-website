@@ -79,9 +79,7 @@ With three decades of experience, PAN India operations, ISO-certified management
 
 Whether organisations require manufacturing manpower services, industrial housekeeping or comprehensive workforce management services, Aqua focuses on reliable execution and long-term operational partnerships.
 
-**Your production. Our people. Shared excellence.**
-
-Visit www.aquafacility.com to explore our integrated industrial workforce solutions.`,
+**Your production. Our people. Shared excellence.**`,
     author: "Aqua Editorial Team",
     readMinutes: 3,
     publishedAt: "2026-12-28",
